@@ -1,12 +1,12 @@
 {
   "model_version": "xpoints-minutes-blend-v4",
-  "trained_at": "2026-11-30T13:14:30Z",
+  "trained_at": "2026-12-01T04:34:07Z",
   "target_gameweek": 13,
   "seasons": [
     "2025-26",
     "2026-27"
   ],
-  "training_rows": 36574,
+  "training_rows": 37249,
   "n_features": 80,
   "features": [
     "total_points_r1",
