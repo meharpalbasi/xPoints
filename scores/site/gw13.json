@@ -1,0 +1,120 @@
+{
+ "projections": {
+  "9": {
+   "horizon_week": 4,
+   "scored_at": "2026-12-04T19:40:25Z",
+   "snapshot_deadline": "2026-10-31T11:00:00Z",
+   "snapshot_archived_at": "2026-10-31T00:36:09Z",
+   "model": "proj-2",
+   "feed": {
+    "available": true,
+    "gameweek": 9,
+    "label": "FPL's official expected points",
+    "generated_at": "2026-10-30T20:37:23Z"
+   },
+   "n": {
+    "all": 669,
+    "played": 307,
+    "starters": 207
+   },
+   "missing_from_live": 0,
+   "metrics": {
+    "all": {
+     "mae": 1.1341,
+     "rmse": 1.9931,
+     "zero_mae": 1.3617,
+     "spearman": 0.6534,
+     "spearman_ci95": [
+      0.6061,
+      0.6975
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.0262
+    },
+    "played": {
+     "mae": 1.8876,
+     "rmse": 2.7202,
+     "zero_mae": 2.9674,
+     "spearman": 0.276,
+     "spearman_ci95": [
+      0.1713,
+      0.3775
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.0235
+    },
+    "starters": {
+     "mae": 2.1995,
+     "rmse": 3.0497,
+     "zero_mae": 3.7488,
+     "spearman": 0.0779,
+     "spearman_ci95": [
+      -0.0627,
+      0.2103
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.109
+    }
+   }
+  },
+  "10": {
+   "horizon_week": 3,
+   "scored_at": "2026-12-04T19:40:25Z",
+   "snapshot_deadline": "2026-11-06T18:30:00Z",
+   "snapshot_archived_at": "2026-11-05T12:02:16Z",
+   "model": "proj-2",
+   "feed": {
+    "available": true,
+    "gameweek": 10,
+    "label": "FPL's official expected points",
+    "generated_at": "2026-11-05T03:20:43Z"
+   },
+   "n": {
+    "all": 670,
+    "played": 307,
+    "starters": 207
+   },
+   "missing_from_live": 0,
+   "metrics": {
+    "all": {
+     "mae": 1.1278,
+     "rmse": 1.9886,
+     "zero_mae": 1.3597,
+     "spearman": 0.662,
+     "spearman_ci95": [
+      0.6155,
+      0.704
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.0773
+    },
+    "played": {
+     "mae": 1.8876,
+     "rmse": 2.7112,
+     "zero_mae": 2.9674,
+     "spearman": 0.2812,
+     "spearman_ci95": [
+      0.1794,
+      0.3827
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.0925
+    },
+    "starters": {
+     "mae": 2.2053,
+     "rmse": 3.031,
+     "zero_mae": 3.7488,
+     "spearman": 0.0726,
+     "spearman_ci95": [
+      -0.0659,
+      0.2145
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.1567
+    }
+   }
+  }
+ },
+ "gameweek": 13,
+ "deadline": "2026-12-01T18:30:00Z"
+}

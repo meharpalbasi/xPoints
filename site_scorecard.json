@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:34:41Z",
+  "generated_at": "2026-12-04T19:40:28Z",
   "method": "The site's projections table and expected-minutes table are frozen at each deadline (site/). Once FPL marks a gameweek data_checked, every frozen projection for it is joined to official results (event/{gw}/live) and scored per named population like the feed; the horizon week is how many deadlines before the gameweek the projection was made. P(60+) is scored with the Brier score against playing sixty minutes, beside the base-rate Brier it must beat; from Gameweek 6 the served number is a blend of the site's estimate and the xPoints model's, and each half is graded too. Entries under scores/site/ never change once written.",
   "populations": {
     "all": "every player in the archive",
@@ -7,7 +7,7 @@
     "starters": "minutes >= 60"
   },
   "summary": {
-    "gameweeks_graded": 9,
+    "gameweeks_graded": 10,
     "by_horizon_week": {
       "0": {
         "gameweeks": 7,
@@ -31,18 +31,18 @@
         "mean_precision_at_20_starters": 0.1493
       },
       "3": {
-        "gameweeks": 6,
-        "mean_mae_all": 1.2674,
-        "mean_zero_mae_all": 1.3846,
-        "mean_spearman_starters": 0.0736,
-        "mean_precision_at_20_starters": 0.1535
+        "gameweeks": 7,
+        "mean_mae_all": 1.2475,
+        "mean_zero_mae_all": 1.3811,
+        "mean_spearman_starters": 0.0735,
+        "mean_precision_at_20_starters": 0.1539
       },
       "4": {
-        "gameweeks": 5,
-        "mean_mae_all": 1.2859,
-        "mean_zero_mae_all": 1.3898,
-        "mean_spearman_starters": 0.0383,
-        "mean_precision_at_20_starters": 0.101
+        "gameweeks": 6,
+        "mean_mae_all": 1.2606,
+        "mean_zero_mae_all": 1.3852,
+        "mean_spearman_starters": 0.0449,
+        "mean_precision_at_20_starters": 0.1024
       }
     },
     "minutes": {
@@ -574,6 +574,36 @@
         0.2252
       ],
       "precision_at_20_starters": 0.1627
+    },
+    {
+      "gameweek": 13,
+      "snapshot": 9,
+      "horizon_week": 4,
+      "n_all": 669,
+      "n_starters": 207,
+      "mae_all": 1.1341,
+      "zero_mae_all": 1.3617,
+      "spearman_starters": 0.0779,
+      "spearman_starters_ci95": [
+        -0.0627,
+        0.2103
+      ],
+      "precision_at_20_starters": 0.109
+    },
+    {
+      "gameweek": 13,
+      "snapshot": 10,
+      "horizon_week": 3,
+      "n_all": 670,
+      "n_starters": 207,
+      "mae_all": 1.1278,
+      "zero_mae_all": 1.3597,
+      "spearman_starters": 0.0726,
+      "spearman_starters_ci95": [
+        -0.0659,
+        0.2145
+      ],
+      "precision_at_20_starters": 0.1567
     }
   ],
   "minutes": [
