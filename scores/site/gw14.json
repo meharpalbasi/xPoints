@@ -1,0 +1,63 @@
+{
+ "projections": {
+  "10": {
+   "horizon_week": 4,
+   "scored_at": "2026-12-07T12:58:13Z",
+   "snapshot_deadline": "2026-11-06T18:30:00Z",
+   "snapshot_archived_at": "2026-11-05T12:02:16Z",
+   "model": "proj-2",
+   "feed": {
+    "available": true,
+    "gameweek": 10,
+    "label": "FPL's official expected points",
+    "generated_at": "2026-11-05T03:20:43Z"
+   },
+   "n": {
+    "all": 670,
+    "played": 309,
+    "starters": 204
+   },
+   "missing_from_live": 0,
+   "metrics": {
+    "all": {
+     "mae": 1.2472,
+     "rmse": 2.236,
+     "zero_mae": 1.3806,
+     "spearman": 0.6527,
+     "spearman_ci95": [
+      0.6059,
+      0.6977
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.15
+    },
+    "played": {
+     "mae": 2.157,
+     "rmse": 3.127,
+     "zero_mae": 2.9935,
+     "spearman": 0.2055,
+     "spearman_ci95": [
+      0.0962,
+      0.3117
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.15
+    },
+    "starters": {
+     "mae": 2.5373,
+     "rmse": 3.5259,
+     "zero_mae": 3.7892,
+     "spearman": -0.0152,
+     "spearman_ci95": [
+      -0.1577,
+      0.1213
+     ],
+     "precision_at_10": 0.0,
+     "precision_at_20": 0.15
+    }
+   }
+  }
+ },
+ "gameweek": 14,
+ "deadline": "2026-12-05T11:00:00Z"
+}
