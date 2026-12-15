@@ -1,0 +1,184 @@
+{
+  "gameweek": 15,
+  "scored_at": "2026-12-15T12:33:15Z",
+  "deadline": "2026-12-12T13:30:00Z",
+  "data_checked": true,
+  "prediction": {
+    "generated_at": "2026-12-12T03:10:56Z",
+    "source": "fpl_ep_next",
+    "model_version": "ep-next-baseline-1",
+    "ordering": null,
+    "rows": 679
+  },
+  "challenger": {
+    "model_version": "xpoints-minutes-blend-v4",
+    "source": "xpoints_model",
+    "generated_at": "2026-12-12T03:11:03Z",
+    "rows": 679
+  },
+  "populations": {
+    "all": "every player in the archive",
+    "played": "minutes > 0",
+    "starters": "minutes >= 60"
+  },
+  "n": {
+    "all": 679,
+    "played": 303,
+    "starters": 206
+  },
+  "missing_from_live": 0,
+  "predictors_available": [
+    "ep_next",
+    "model",
+    "zero"
+  ],
+  "coverage": {
+    "model": {
+      "predicted": 679,
+      "missing": 0
+    }
+  },
+  "metrics": {
+    "all": {
+      "ep_next": {
+        "mae": 1.1649,
+        "rmse": 2.3315,
+        "bias": -0.0842,
+        "spearman": 0.714,
+        "spearman_ci95": [
+          0.6646,
+          0.7617
+        ],
+        "precision_at_10": 0.0,
+        "precision_at_20": 0.0578,
+        "captain_regret": 17.0
+      },
+      "zero": {
+        "mae": 1.3814,
+        "rmse": 2.9622,
+        "bias": -1.3608
+      },
+      "model": {
+        "n": 679,
+        "coverage": 1.0,
+        "mae": 1.1022,
+        "rmse": 2.1933,
+        "bias": -0.1272,
+        "spearman": 0.7253,
+        "spearman_ci95": [
+          0.6825,
+          0.7661
+        ],
+        "precision_at_10": 0.0,
+        "precision_at_20": 0.1,
+        "captain_regret": 14.0,
+        "ep_next_same_rows": {
+          "n": 679,
+          "mae": 1.1649,
+          "spearman": 0.714,
+          "precision_at_10": 0.0,
+          "precision_at_20": 0.0578,
+          "captain_regret": 17.0
+        }
+      },
+      "model_p60": {
+        "n": 679,
+        "brier": 0.0782,
+        "base_rate": 0.3034,
+        "base_rate_brier": 0.2113
+      }
+    },
+    "played": {
+      "ep_next": {
+        "mae": 2.3089,
+        "rmse": 3.3773,
+        "bias": -0.4904,
+        "spearman": 0.3341,
+        "spearman_ci95": [
+          0.2297,
+          0.434
+        ],
+        "precision_at_10": 0.0,
+        "precision_at_20": 0.06
+      },
+      "zero": {
+        "mae": 3.0957,
+        "rmse": 4.4343,
+        "bias": -3.0495
+      },
+      "model": {
+        "n": 303,
+        "coverage": 1.0,
+        "mae": 2.1377,
+        "rmse": 3.1803,
+        "bias": -0.6173,
+        "spearman": 0.3698,
+        "spearman_ci95": [
+          0.2648,
+          0.4624
+        ],
+        "precision_at_10": 0.0,
+        "precision_at_20": 0.1,
+        "ep_next_same_rows": {
+          "n": 303,
+          "mae": 2.3089,
+          "spearman": 0.3341,
+          "precision_at_10": 0.0,
+          "precision_at_20": 0.06
+        }
+      },
+      "model_p60": {
+        "n": 303,
+        "brier": 0.1403,
+        "base_rate": 0.6799,
+        "base_rate_brier": 0.2176
+      }
+    },
+    "starters": {
+      "ep_next": {
+        "mae": 2.8422,
+        "rmse": 3.8769,
+        "bias": -0.7675,
+        "spearman": 0.0532,
+        "spearman_ci95": [
+          -0.0836,
+          0.1872
+        ],
+        "precision_at_10": 0.0,
+        "precision_at_20": 0.0807
+      },
+      "zero": {
+        "mae": 3.9175,
+        "rmse": 5.145,
+        "bias": -3.8592
+      },
+      "model": {
+        "n": 206,
+        "coverage": 1.0,
+        "mae": 2.6192,
+        "rmse": 3.6444,
+        "bias": -0.9777,
+        "spearman": 0.0562,
+        "spearman_ci95": [
+          -0.0763,
+          0.189
+        ],
+        "precision_at_10": 0.0,
+        "precision_at_20": 0.1,
+        "ep_next_same_rows": {
+          "n": 206,
+          "mae": 2.8422,
+          "spearman": 0.0532,
+          "precision_at_10": 0.0,
+          "precision_at_20": 0.0807
+        }
+      },
+      "model_p60": {
+        "n": 206,
+        "brier": 0.1348,
+        "base_rate": 1.0,
+        "base_rate_brier": 0.0
+      }
+    }
+  }
+}
