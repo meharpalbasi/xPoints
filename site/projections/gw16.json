@@ -13,9 +13,9 @@
   "available": true,
   "gameweek": 16,
   "label": "FPL's official expected points",
-  "generated_at": "2026-12-15T12:32:17Z"
+  "generated_at": "2026-12-16T17:51:39Z"
  },
- "site_generated_at": "2026-12-16T06:24:54.380Z",
+ "site_generated_at": "2026-12-16T23:54:12.442Z",
  "rows": [
   {
    "player_id": 1,
@@ -3322,7 +3322,7 @@
    "rate": 2.67,
    "rate_source": "feed",
    "xp": {
-    "16": 1.2,
+    "16": 1.6,
     "17": 1.9,
     "18": 2.0,
     "19": 1.9,
@@ -10946,6 +10946,6 @@
    }
   }
  ],
- "archived_at": "2026-12-16T06:24:54Z",
+ "archived_at": "2026-12-16T23:54:12Z",
  "deadline": "2026-12-19T11:00:00Z"
 }
