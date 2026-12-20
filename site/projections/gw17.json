@@ -13,9 +13,9 @@
   "available": true,
   "gameweek": 17,
   "label": "FPL's official expected points",
-  "generated_at": "2026-12-19T22:53:06Z"
+  "generated_at": "2026-12-20T01:45:12Z"
  },
- "site_generated_at": "2026-12-20T01:45:15.865Z",
+ "site_generated_at": "2026-12-20T07:48:38.233Z",
  "rows": [
   {
    "player_id": 1,
@@ -7287,13 +7287,13 @@
    "web_name": "Tonali",
    "team": 19,
    "element_type": 3,
-   "rate": 2.86,
+   "rate": 3.03,
    "rate_source": "feed",
    "xp": {
-    "17": 1.7,
-    "18": 1.8,
+    "17": 1.8,
+    "18": 1.9,
     "19": 1.8,
-    "20": 1.9,
+    "20": 2.0,
     "21": 1.9
    }
   },
@@ -9383,14 +9383,14 @@
    "web_name": "Mendy",
    "team": 11,
    "element_type": 2,
-   "rate": 5.2,
+   "rate": 5.53,
    "rate_source": "feed",
    "xp": {
-    "17": 4.7,
-    "18": 4.5,
-    "19": 4.0,
-    "20": 3.6,
-    "21": 3.6
+    "17": 5.0,
+    "18": 4.8,
+    "19": 4.2,
+    "20": 3.7,
+    "21": 3.7
    }
   },
   {
@@ -10946,6 +10946,6 @@
    }
   }
  ],
- "archived_at": "2026-12-20T01:45:16Z",
+ "archived_at": "2026-12-20T07:48:38Z",
  "deadline": "2026-12-26T11:00:00Z"
 }
