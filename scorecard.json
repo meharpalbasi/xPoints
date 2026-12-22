@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:14:14Z",
+  "generated_at": "2026-12-22T19:00:56Z",
   "method": "Each archived pre-deadline snapshot is joined to official FPL results (event/{gw}/live) once the event is data_checked. Metrics are reported per named population; ties in rankings are broken at random and averaged. Files under scores/ are immutable once written.",
   "populations": {
     "all": "every player in the archive",
@@ -7,7 +7,7 @@
     "starters": "minutes >= 60"
   },
   "summary": {
-    "scored_gameweeks": 15,
+    "scored_gameweeks": 16,
     "promotion_ready": false,
     "promotion": {
       "ready": false,
@@ -16,37 +16,37 @@
       "window_gameweeks": 6,
       "gameweeks_in_window": 6,
       "gameweeks": [
-        10,
         11,
         12,
         13,
         14,
-        15
+        15,
+        16
       ],
       "starter_spearman_diff": {
-        "mean": 0.0274,
-        "se": 0.0278,
+        "mean": 0.0117,
+        "se": 0.0224,
         "ci95": [
-          -0.0271,
-          0.082
+          -0.0321,
+          0.0556
         ]
       },
       "precision_at_20_starters": {
-        "model_mean": 0.1474,
-        "ep_next_mean": 0.1248
+        "model_mean": 0.1384,
+        "ep_next_mean": 0.1303
       },
       "reasons": [
         "paired 95% interval for starter rank match includes zero"
       ],
       "rule": "over the last 6 paired gameweeks of one model version, each with the model covering at least 95% of the graded players and ep_next read on the same players: model starter Spearman ahead with the paired 95% interval above zero, and starter precision at 20 (present every gameweek) at least ep_next's; the feed is switched by a person, never by this file"
     },
-    "mean_ep_next_spearman_starters": 0.0713,
+    "mean_ep_next_spearman_starters": 0.0756,
     "calibration": {
       "note": "bias is mean prediction minus mean actual over every player in the archive; expected points target the mean, so zero is the aim. RMSE is the error a mean-targeting forecast minimises; MAE rewards shrinking towards the median of a target where half the players score zero.",
       "ep_next": {
-        "gameweeks": 15,
-        "mean_bias_all": -0.0385,
-        "mean_rmse_all": 2.32
+        "gameweeks": 16,
+        "mean_bias_all": -0.0422,
+        "mean_rmse_all": 2.3081
       },
       "model_version": "xpoints-minutes-blend-v4",
       "models": {
@@ -84,31 +84,32 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
-          "mean_bias_all": -0.0983,
-          "mean_rmse_all": 2.0322,
-          "mean_mae_all": 1.0551,
-          "ep_next_mean_bias_same_gameweeks": -0.0525,
-          "ep_next_mean_rmse_same_gameweeks": 2.284,
-          "ep_next_mean_mae_same_gameweeks": 1.1659
+          "mean_bias_all": -0.0991,
+          "mean_rmse_all": 2.0351,
+          "mean_mae_all": 1.0523,
+          "ep_next_mean_bias_same_gameweeks": -0.0567,
+          "ep_next_mean_rmse_same_gameweeks": 2.2699,
+          "ep_next_mean_mae_same_gameweeks": 1.1563
         }
       }
     },
     "model_vs_ep_next_starter_spearman": {
       "model_version": "xpoints-minutes-blend-v4",
       "gameweeks": 6,
-      "mean_diff": 0.0274,
-      "sd_diff": 0.0682
+      "mean_diff": 0.0117,
+      "sd_diff": 0.0548
     },
-    "mean_ep_next_mae_all": 1.2275,
-    "mean_zero_mae_all": 1.4034,
+    "mean_ep_next_mae_all": 1.217,
+    "mean_zero_mae_all": 1.4016,
     "power": {
       "effect_to_detect": 0.05,
-      "per_gameweek_sd_used": 0.0913,
+      "per_gameweek_sd_used": 0.0898,
       "sd_source": "observed across scored gameweeks",
-      "gameweeks_needed_power_80": 27,
-      "gameweeks_needed_power_90": 36,
+      "gameweeks_needed_power_80": 26,
+      "gameweeks_needed_power_90": 34,
       "formula": "n = ((z_{1-alpha/2} + z_power) * sd / effect)^2, one-sample normal approximation, alpha 0.05"
     }
   },
@@ -766,6 +767,51 @@
       "model_captain_regret": 14.0,
       "model_p60_brier_all": 0.0782,
       "model_p60_base_rate_brier_all": 0.2113,
+      "price_spearman_starters": null,
+      "blend_spearman_starters": null,
+      "blend_precision_at_20_starters": null
+    },
+    {
+      "gameweek": 16,
+      "deadline": "2026-12-19T11:00:00Z",
+      "generated_at": "2026-12-19T10:32:43Z",
+      "source": "fpl_ep_next",
+      "model_version": "xpoints-minutes-blend-v4",
+      "model_coverage": {
+        "predicted": 683,
+        "missing": 0
+      },
+      "model_coverage_share": 1.0,
+      "ep_next_mae_all_on_model_rows": 1.06,
+      "ep_next_spearman_starters_on_model_rows": 0.139,
+      "ep_next_precision_at_20_starters_on_model_rows": 0.1682,
+      "n_all": 683,
+      "n_played": 310,
+      "n_starters": 204,
+      "ep_next_mae_all": 1.06,
+      "zero_mae_all": 1.3748,
+      "ep_next_spearman_all": 0.7728,
+      "ep_next_spearman_starters": 0.139,
+      "ep_next_spearman_starters_ci95": [
+        0.0109,
+        0.287
+      ],
+      "ep_next_precision_at_20_starters": 0.1682,
+      "ep_next_captain_regret": 5.82,
+      "ep_next_rmse_all": 2.1286,
+      "ep_next_bias_all": -0.0987,
+      "model_mae_all": 1.025,
+      "model_rmse_all": 2.0647,
+      "model_bias_all": -0.1077,
+      "model_spearman_starters": 0.155,
+      "model_spearman_starters_ci95": [
+        0.0248,
+        0.2853
+      ],
+      "model_precision_at_20_starters": 0.178,
+      "model_captain_regret": 5.0,
+      "model_p60_brier_all": 0.0771,
+      "model_p60_base_rate_brier_all": 0.2095,
       "price_spearman_starters": null,
       "blend_spearman_starters": null,
       "blend_precision_at_20_starters": null
