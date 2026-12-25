@@ -13,9 +13,9 @@
   "available": true,
   "gameweek": 17,
   "label": "FPL's official expected points",
-  "generated_at": "2026-12-24T13:35:05Z"
+  "generated_at": "2026-12-24T19:52:31Z"
  },
- "site_generated_at": "2026-12-24T19:52:32.658Z",
+ "site_generated_at": "2026-12-25T00:00:02.935Z",
  "rows": [
   {
    "player_id": 1,
@@ -4887,11 +4887,11 @@
    "web_name": "Davis",
    "team": 12,
    "element_type": 2,
-   "rate": 3.58,
+   "rate": 3.49,
    "rate_source": "feed",
    "xp": {
-    "17": 2.7,
-    "18": 2.8,
+    "17": 2.6,
+    "18": 2.7,
     "19": 2.3,
     "20": 3.0,
     "21": 2.2
@@ -10994,6 +10994,6 @@
    }
   }
  ],
- "archived_at": "2026-12-24T19:52:32Z",
+ "archived_at": "2026-12-25T00:00:03Z",
  "deadline": "2026-12-26T11:00:00Z"
 }
