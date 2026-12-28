@@ -1,0 +1,233 @@
+{
+ "projections": {
+  "15": {
+   "horizon_week": 2,
+   "scored_at": "2026-12-28T18:50:10Z",
+   "snapshot_deadline": "2026-12-12T13:30:00Z",
+   "snapshot_archived_at": "2026-12-12T03:11:00Z",
+   "model": "proj-2",
+   "feed": {
+    "available": true,
+    "gameweek": 15,
+    "label": "FPL's official expected points",
+    "generated_at": "2026-12-11T10:03:47Z"
+   },
+   "n": {
+    "all": 679,
+    "played": 306,
+    "starters": 208
+   },
+   "missing_from_live": 0,
+   "metrics": {
+    "all": {
+     "mae": 1.1819,
+     "rmse": 2.2277,
+     "zero_mae": 1.3594,
+     "spearman": 0.6736,
+     "spearman_ci95": [
+      0.6294,
+      0.7132
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1
+    },
+    "played": {
+     "mae": 2.0797,
+     "rmse": 3.0999,
+     "zero_mae": 3.0163,
+     "spearman": 0.2845,
+     "spearman_ci95": [
+      0.1692,
+      0.3984
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1128
+    },
+    "starters": {
+     "mae": 2.5288,
+     "rmse": 3.5987,
+     "zero_mae": 3.9615,
+     "spearman": 0.0221,
+     "spearman_ci95": [
+      -0.1231,
+      0.1634
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1325
+    }
+   }
+  },
+  "16": {
+   "horizon_week": 1,
+   "scored_at": "2026-12-28T18:50:10Z",
+   "snapshot_deadline": "2026-12-19T11:00:00Z",
+   "snapshot_archived_at": "2026-12-19T04:41:11Z",
+   "model": "proj-2",
+   "feed": {
+    "available": true,
+    "gameweek": 16,
+    "label": "FPL's official expected points",
+    "generated_at": "2026-12-18T23:28:19Z"
+   },
+   "n": {
+    "all": 683,
+    "played": 306,
+    "starters": 208
+   },
+   "missing_from_live": 0,
+   "metrics": {
+    "all": {
+     "mae": 1.1382,
+     "rmse": 2.179,
+     "zero_mae": 1.3514,
+     "spearman": 0.7005,
+     "spearman_ci95": [
+      0.6608,
+      0.7415
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1115
+    },
+    "played": {
+     "mae": 2.0444,
+     "rmse": 3.0422,
+     "zero_mae": 3.0163,
+     "spearman": 0.3529,
+     "spearman_ci95": [
+      0.2444,
+      0.4616
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1365
+    },
+    "starters": {
+     "mae": 2.4798,
+     "rmse": 3.5234,
+     "zero_mae": 3.9615,
+     "spearman": 0.0846,
+     "spearman_ci95": [
+      -0.0627,
+      0.23
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1855
+    }
+   }
+  },
+  "17": {
+   "horizon_week": 0,
+   "scored_at": "2026-12-28T18:50:10Z",
+   "snapshot_deadline": "2026-12-26T11:00:00Z",
+   "snapshot_archived_at": "2026-12-26T05:23:25Z",
+   "model": "proj-2",
+   "feed": {
+    "available": true,
+    "gameweek": 17,
+    "label": "FPL's official expected points",
+    "generated_at": "2026-12-25T23:49:00Z"
+   },
+   "n": {
+    "all": 686,
+    "played": 306,
+    "starters": 208
+   },
+   "missing_from_live": 0,
+   "metrics": {
+    "all": {
+     "mae": 1.0618,
+     "rmse": 2.1558,
+     "zero_mae": 1.3455,
+     "spearman": 0.7695,
+     "spearman_ci95": [
+      0.7328,
+      0.8064
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.15
+    },
+    "played": {
+     "mae": 2.1029,
+     "rmse": 3.1054,
+     "zero_mae": 3.0163,
+     "spearman": 0.3192,
+     "spearman_ci95": [
+      0.2135,
+      0.4248
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.159
+    },
+    "starters": {
+     "mae": 2.5505,
+     "rmse": 3.5913,
+     "zero_mae": 3.9615,
+     "spearman": 0.0368,
+     "spearman_ci95": [
+      -0.1071,
+      0.1814
+     ],
+     "precision_at_10": 0.1,
+     "precision_at_20": 0.1792
+    }
+   }
+  }
+ },
+ "gameweek": 17,
+ "deadline": "2026-12-26T11:00:00Z",
+ "xmins": {
+  "scored_at": "2026-12-28T18:50:10Z",
+  "snapshot_archived_at": "2026-12-26T05:23:25Z",
+  "model": "xmins-1",
+  "n": 686,
+  "missing_from_live": 0,
+  "base_rate_60": 0.3032,
+  "brier_60": 0.0783,
+  "brier_base_rate": 0.2113,
+  "brier_skill": 0.6292,
+  "minutes_mae": 13.0567,
+  "minutes_mae_played": 20.5284,
+  "brier_appear": 0.0807,
+  "n_site": 686,
+  "brier_60_site": 0.0844,
+  "n_model": 686,
+  "brier_60_model": 0.0792,
+  "brier_60_on_model_rows": 0.0783,
+  "calibration": [
+   {
+    "from": 0.0,
+    "to": 0.2,
+    "n": 409,
+    "predicted": 0.0368,
+    "actual": 0.0244
+   },
+   {
+    "from": 0.2,
+    "to": 0.4,
+    "n": 61,
+    "predicted": 0.2995,
+    "actual": 0.3279
+   },
+   {
+    "from": 0.4,
+    "to": 0.6,
+    "n": 40,
+    "predicted": 0.4845,
+    "actual": 0.7
+   },
+   {
+    "from": 0.6,
+    "to": 0.8,
+    "n": 68,
+    "predicted": 0.7104,
+    "actual": 0.7206
+   },
+   {
+    "from": 0.8,
+    "to": 1.0,
+    "n": 108,
+    "predicted": 0.8883,
+    "actual": 0.9352
+   }
+  ]
+ }
+}
