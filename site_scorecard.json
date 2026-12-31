@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:28:52Z",
+  "generated_at": "2026-12-31T18:34:02Z",
   "method": "The site's projections table and expected-minutes table are frozen at each deadline (site/). Once FPL marks a gameweek data_checked, every frozen projection for it is joined to official results (event/{gw}/live) and scored per named population like the feed; the horizon week is how many deadlines before the gameweek the projection was made. P(60+) is scored with the Brier score against playing sixty minutes, beside the base-rate Brier it must beat; from Gameweek 6 the served number is a blend of the site's estimate and the xPoints model's, and each half is graded too. Entries under scores/site/ never change once written.",
   "populations": {
     "all": "every player in the archive",
@@ -7,35 +7,35 @@
     "starters": "minutes >= 60"
   },
   "summary": {
-    "gameweeks_graded": 14,
+    "gameweeks_graded": 15,
     "by_horizon_week": {
       "0": {
-        "gameweeks": 10,
-        "mean_mae_all": 1.1554,
-        "mean_zero_mae_all": 1.3846,
-        "mean_spearman_starters": 0.0887,
-        "mean_precision_at_20_starters": 0.151
+        "gameweeks": 11,
+        "mean_mae_all": 1.1575,
+        "mean_zero_mae_all": 1.3855,
+        "mean_spearman_starters": 0.0859,
+        "mean_precision_at_20_starters": 0.1495
       },
       "1": {
-        "gameweeks": 9,
-        "mean_mae_all": 1.2202,
-        "mean_zero_mae_all": 1.3904,
-        "mean_spearman_starters": 0.0584,
-        "mean_precision_at_20_starters": 0.1861
+        "gameweeks": 10,
+        "mean_mae_all": 1.2194,
+        "mean_zero_mae_all": 1.3919,
+        "mean_spearman_starters": 0.0612,
+        "mean_precision_at_20_starters": 0.1921
       },
       "2": {
-        "gameweeks": 8,
-        "mean_mae_all": 1.2411,
-        "mean_zero_mae_all": 1.3783,
-        "mean_spearman_starters": 0.0592,
-        "mean_precision_at_20_starters": 0.1472
+        "gameweeks": 9,
+        "mean_mae_all": 1.2399,
+        "mean_zero_mae_all": 1.382,
+        "mean_spearman_starters": 0.0561,
+        "mean_precision_at_20_starters": 0.1611
       },
       "3": {
-        "gameweeks": 7,
-        "mean_mae_all": 1.2475,
-        "mean_zero_mae_all": 1.3811,
-        "mean_spearman_starters": 0.0735,
-        "mean_precision_at_20_starters": 0.1539
+        "gameweeks": 8,
+        "mean_mae_all": 1.2517,
+        "mean_zero_mae_all": 1.3859,
+        "mean_spearman_starters": 0.0656,
+        "mean_precision_at_20_starters": 0.1738
       },
       "4": {
         "gameweeks": 7,
@@ -46,52 +46,52 @@
       }
     },
     "minutes": {
-      "gameweeks": 10,
-      "mean_brier_60": 0.0803,
-      "mean_brier_60_site": 0.0871,
-      "mean_brier_60_model": 0.0802,
-      "mean_brier_base_rate": 0.2124,
-      "mean_brier_skill": 0.6221,
-      "mean_minutes_mae": 13.5777,
-      "mean_minutes_mae_played": 20.1397,
+      "gameweeks": 11,
+      "mean_brier_60": 0.0816,
+      "mean_brier_60_site": 0.0882,
+      "mean_brier_60_model": 0.0819,
+      "mean_brier_base_rate": 0.2123,
+      "mean_brier_skill": 0.6159,
+      "mean_minutes_mae": 13.6602,
+      "mean_minutes_mae_played": 20.3441,
       "latest_calibration": [
         {
           "from": 0.0,
           "to": 0.2,
-          "n": 409,
-          "predicted": 0.0368,
-          "actual": 0.0244
+          "n": 414,
+          "predicted": 0.0388,
+          "actual": 0.0435
         },
         {
           "from": 0.2,
           "to": 0.4,
-          "n": 61,
-          "predicted": 0.2995,
-          "actual": 0.3279
+          "n": 52,
+          "predicted": 0.2815,
+          "actual": 0.4808
         },
         {
           "from": 0.4,
           "to": 0.6,
-          "n": 40,
-          "predicted": 0.4845,
-          "actual": 0.7
+          "n": 50,
+          "predicted": 0.5062,
+          "actual": 0.44
         },
         {
           "from": 0.6,
           "to": 0.8,
-          "n": 68,
-          "predicted": 0.7104,
-          "actual": 0.7206
+          "n": 59,
+          "predicted": 0.7042,
+          "actual": 0.7119
         },
         {
           "from": 0.8,
           "to": 1.0,
-          "n": 108,
-          "predicted": 0.8883,
-          "actual": 0.9352
+          "n": 116,
+          "predicted": 0.8834,
+          "actual": 0.8879
         }
       ],
-      "latest_gameweek": 17
+      "latest_gameweek": 18
     }
   },
   "gameweeks": [
@@ -709,6 +709,66 @@
         0.1814
       ],
       "precision_at_20_starters": 0.1792
+    },
+    {
+      "gameweek": 18,
+      "snapshot": 15,
+      "horizon_week": 3,
+      "n_all": 679,
+      "n_starters": 210,
+      "mae_all": 1.2811,
+      "zero_mae_all": 1.4197,
+      "spearman_starters": 0.0106,
+      "spearman_starters_ci95": [
+        -0.136,
+        0.1627
+      ],
+      "precision_at_20_starters": 0.3125
+    },
+    {
+      "gameweek": 18,
+      "snapshot": 16,
+      "horizon_week": 2,
+      "n_all": 683,
+      "n_starters": 210,
+      "mae_all": 1.2305,
+      "zero_mae_all": 1.4114,
+      "spearman_starters": 0.0319,
+      "spearman_starters_ci95": [
+        -0.11,
+        0.1801
+      ],
+      "precision_at_20_starters": 0.2722
+    },
+    {
+      "gameweek": 18,
+      "snapshot": 17,
+      "horizon_week": 1,
+      "n_all": 686,
+      "n_starters": 210,
+      "mae_all": 1.2122,
+      "zero_mae_all": 1.4052,
+      "spearman_starters": 0.0863,
+      "spearman_starters_ci95": [
+        -0.0528,
+        0.2264
+      ],
+      "precision_at_20_starters": 0.2465
+    },
+    {
+      "gameweek": 18,
+      "snapshot": 18,
+      "horizon_week": 0,
+      "n_all": 691,
+      "n_starters": 210,
+      "mae_all": 1.1786,
+      "zero_mae_all": 1.3951,
+      "spearman_starters": 0.0582,
+      "spearman_starters_ci95": [
+        -0.0833,
+        0.2034
+      ],
+      "precision_at_20_starters": 0.135
     }
   ],
   "minutes": [
@@ -1209,6 +1269,56 @@
           "n": 108,
           "predicted": 0.8883,
           "actual": 0.9352
+        }
+      ]
+    },
+    {
+      "gameweek": 18,
+      "n": 691,
+      "brier_60": 0.0943,
+      "brier_60_site": 0.0974,
+      "brier_60_model": 0.0961,
+      "n_model": 691,
+      "brier_base_rate": 0.2115,
+      "brier_skill": 0.5544,
+      "minutes_mae": 14.4861,
+      "minutes_mae_played": 22.3883,
+      "base_rate_60": 0.3039,
+      "calibration": [
+        {
+          "from": 0.0,
+          "to": 0.2,
+          "n": 414,
+          "predicted": 0.0388,
+          "actual": 0.0435
+        },
+        {
+          "from": 0.2,
+          "to": 0.4,
+          "n": 52,
+          "predicted": 0.2815,
+          "actual": 0.4808
+        },
+        {
+          "from": 0.4,
+          "to": 0.6,
+          "n": 50,
+          "predicted": 0.5062,
+          "actual": 0.44
+        },
+        {
+          "from": 0.6,
+          "to": 0.8,
+          "n": 59,
+          "predicted": 0.7042,
+          "actual": 0.7119
+        },
+        {
+          "from": 0.8,
+          "to": 1.0,
+          "n": 116,
+          "predicted": 0.8834,
+          "actual": 0.8879
         }
       ]
     }
