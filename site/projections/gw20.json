@@ -13,9 +13,9 @@
   "available": true,
   "gameweek": 20,
   "label": "FPL's official expected points",
-  "generated_at": "2027-01-01T22:38:01Z"
+  "generated_at": "2027-01-02T03:13:56Z"
  },
- "site_generated_at": "2027-01-02T03:13:57.147Z",
+ "site_generated_at": "2027-01-02T11:14:12.813Z",
  "rows": [
   {
    "player_id": 1,
@@ -199,14 +199,14 @@
    "web_name": "Saka",
    "team": 1,
    "element_type": 3,
-   "rate": 5.6,
-   "rate_source": "season",
+   "rate": 0.0,
+   "rate_source": "feed",
    "xp": {
-    "20": 0.2,
-    "21": 0.4,
-    "22": 0.5,
-    "23": 0.4,
-    "24": 0.4
+    "20": 0.0,
+    "21": 0.1,
+    "22": 0.2,
+    "23": 0.2,
+    "24": 0.3
    }
   },
   {
@@ -3895,14 +3895,14 @@
    "web_name": "Alcaraz",
    "team": 9,
    "element_type": 3,
-   "rate": 4.94,
+   "rate": 5.43,
    "rate_source": "feed",
    "xp": {
-    "20": 2.0,
-    "21": 1.8,
-    "22": 1.8,
-    "23": 1.4,
-    "24": 1.6
+    "20": 2.2,
+    "21": 1.9,
+    "22": 1.9,
+    "23": 1.5,
+    "24": 1.7
    }
   },
   {
@@ -8695,8 +8695,8 @@
    "web_name": "Diarra",
    "team": 20,
    "element_type": 3,
-   "rate": 2.63,
-   "rate_source": "feed",
+   "rate": 3.8,
+   "rate_source": "season",
    "xp": {
     "20": 0.0,
     "21": 0.0,
@@ -11138,6 +11138,6 @@
    }
   }
  ],
- "archived_at": "2027-01-02T03:13:57Z",
+ "archived_at": "2027-01-02T11:14:13Z",
  "deadline": "2027-01-05T18:00:00Z"
 }
